@@ -1,0 +1,15 @@
+node_modules/
+.env
+
+# Java
+target/
+build/
+.gradle/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
